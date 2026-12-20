@@ -1,0 +1,8 @@
+customer_id,age,region,revenue,quantity,purchase_date,returned
+0001,29,Java,8400000,2,2026-04-05,false
+0002,,Sumatra,7950000,1,2026-04-07,false
+0003,31,Java,,4,2026-04-09,true
+0004,32,Kalimantan,6800000,3,2026-04-10,false
+0005,34,Bali,7000000,6,2026-04-12,false
+0006,35,Java,125000000,27,2026-04-16,false
+0003,31,Java,,4,2026-04-09,true

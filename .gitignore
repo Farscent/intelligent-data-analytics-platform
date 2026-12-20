@@ -1,0 +1,16 @@
+.venv/
+.deps/
+.browser-deps/
+.pg-data/
+.pg.log
+.npm-cache/
+.verification/
+.env
+.env.*
+!.env.example
+__pycache__/
+.pytest_cache/
+node_modules/
+.next/
+*.tsbuildinfo
+next-env.d.ts
